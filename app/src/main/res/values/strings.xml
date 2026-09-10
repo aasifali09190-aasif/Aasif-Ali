@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Aasif Ali</string>
+    <string name="dev_title">Android &amp; Full Stack Software Engineer</string>
+    <string name="dev_location">Global Remote / Open to Opportunities</string>
+    <string name="dev_email">aasifali09190@gmail.com</string>
+    <string name="dev_github">https://github.com/aasifali09190-aasif</string>
+    <string name="nav_home">Overview</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_experience">Timeline</string>
+    <string name="nav_scratchpad">Ideas &amp; Notes</string>
+</resources>
